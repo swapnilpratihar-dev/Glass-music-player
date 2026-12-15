@@ -4,7 +4,7 @@
 
 ![Saya Beats](https://raw.githubusercontent.com/lyraMusicApp/SayaBeats/main/androidApp/src/main/ic_launcher-playstore.png)
 
-**A Next-Generation Liquid Glass Music Streaming Experience**
+**A Next-Generation Liquid Glass Music Streaming Experience**(**Advanced Fork Of Saya beats With FLAC level audio quality**)
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Desktop-green.svg)](https://github.com/lyraMusicApp/SayaBeats)
